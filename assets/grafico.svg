@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e9d2"/>
+<line x1="70" y1="78" x2="70" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="95" y1="78" x2="95" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="120" y1="78" x2="120" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="145" y1="78" x2="145" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="170" y1="78" x2="170" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="195" y1="78" x2="195" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="220" y1="78" x2="220" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="245" y1="78" x2="245" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="270" y1="78" x2="270" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="295" y1="78" x2="295" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="320" y1="78" x2="320" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="345" y1="78" x2="345" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="370" y1="78" x2="370" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="395" y1="78" x2="395" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="420" y1="78" x2="420" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="445" y1="78" x2="445" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="470" y1="78" x2="470" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="495" y1="78" x2="495" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="520" y1="78" x2="520" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="545" y1="78" x2="545" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="570" y1="78" x2="570" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="595" y1="78" x2="595" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="620" y1="78" x2="620" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="645" y1="78" x2="645" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="670" y1="78" x2="670" y2="404" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="78" x2="670" y2="78" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="103" x2="670" y2="103" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="128" x2="670" y2="128" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="153" x2="670" y2="153" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="178" x2="670" y2="178" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="203" x2="670" y2="203" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="228" x2="670" y2="228" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="253" x2="670" y2="253" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="278" x2="670" y2="278" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="303" x2="670" y2="303" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="328" x2="670" y2="328" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="353" x2="670" y2="353" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="378" x2="670" y2="378" stroke="#d8c9a3" stroke-width="1"/>
+<line x1="70" y1="403" x2="670" y2="403" stroke="#d8c9a3" stroke-width="1"/>
+<text x="70" y="40" font-family="Georgia,serif" font-size="24" fill="#3b2a18">ARA 812 · Curvas de progressão (níveis 1–20)</text>
+<text x="70" y="62" font-family="Georgia,serif" font-size="13" fill="#6b543a">cada curva normalizada pelo valor do nível 20 · gerado pelo próprio código Go</text>
+<polyline points="70.0,404.0 101.6,400.1 133.2,394.7 164.7,387.8 196.3,379.5 227.9,369.7 259.5,358.4 291.1,345.7 322.6,331.4 354.2,315.8 385.8,298.6 417.4,280.0 448.9,259.9 480.5,238.3 512.1,215.3 543.7,190.8 575.3,164.8 606.8,137.3 638.4,108.4 670.0,78.0" fill="none" stroke="#8a3324" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="70.0" cy="404.0" r="3" fill="#8a3324"/>
+<circle cx="101.6" cy="400.1" r="3" fill="#8a3324"/>
+<circle cx="133.2" cy="394.7" r="3" fill="#8a3324"/>
+<circle cx="164.7" cy="387.8" r="3" fill="#8a3324"/>
+<circle cx="196.3" cy="379.5" r="3" fill="#8a3324"/>
+<circle cx="227.9" cy="369.7" r="3" fill="#8a3324"/>
+<circle cx="259.5" cy="358.4" r="3" fill="#8a3324"/>
+<circle cx="291.1" cy="345.7" r="3" fill="#8a3324"/>
+<circle cx="322.6" cy="331.4" r="3" fill="#8a3324"/>
+<circle cx="354.2" cy="315.8" r="3" fill="#8a3324"/>
+<circle cx="385.8" cy="298.6" r="3" fill="#8a3324"/>
+<circle cx="417.4" cy="280.0" r="3" fill="#8a3324"/>
+<circle cx="448.9" cy="259.9" r="3" fill="#8a3324"/>
+<circle cx="480.5" cy="238.3" r="3" fill="#8a3324"/>
+<circle cx="512.1" cy="215.3" r="3" fill="#8a3324"/>
+<circle cx="543.7" cy="190.8" r="3" fill="#8a3324"/>
+<circle cx="575.3" cy="164.8" r="3" fill="#8a3324"/>
+<circle cx="606.8" cy="137.3" r="3" fill="#8a3324"/>
+<circle cx="638.4" cy="108.4" r="3" fill="#8a3324"/>
+<circle cx="670.0" cy="78.0" r="3" fill="#8a3324"/>
+<line x1="686" y1="94" x2="710" y2="94" stroke="#8a3324" stroke-width="3"/>
+<text x="686" y="112" font-family="Georgia,serif" font-size="13" fill="#3b2a18">XP acumulado</text>
+<text x="686" y="128" font-family="Georgia,serif" font-size="12" fill="#6b543a">nv20 = 26600</text>
+<polyline points="70.0,381.6 101.6,371.9 133.2,361.6 164.7,350.6 196.3,338.8 227.9,326.4 259.5,313.2 291.1,299.3 322.6,284.8 354.2,269.5 385.8,253.5 417.4,236.8 448.9,219.4 480.5,201.3 512.1,182.5 543.7,163.0 575.3,142.8 606.8,121.9 638.4,100.3 670.0,78.0" fill="none" stroke="#2e6b46" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="70.0" cy="381.6" r="3" fill="#2e6b46"/>
+<circle cx="101.6" cy="371.9" r="3" fill="#2e6b46"/>
+<circle cx="133.2" cy="361.6" r="3" fill="#2e6b46"/>
+<circle cx="164.7" cy="350.6" r="3" fill="#2e6b46"/>
+<circle cx="196.3" cy="338.8" r="3" fill="#2e6b46"/>
+<circle cx="227.9" cy="326.4" r="3" fill="#2e6b46"/>
+<circle cx="259.5" cy="313.2" r="3" fill="#2e6b46"/>
+<circle cx="291.1" cy="299.3" r="3" fill="#2e6b46"/>
+<circle cx="322.6" cy="284.8" r="3" fill="#2e6b46"/>
+<circle cx="354.2" cy="269.5" r="3" fill="#2e6b46"/>
+<circle cx="385.8" cy="253.5" r="3" fill="#2e6b46"/>
+<circle cx="417.4" cy="236.8" r="3" fill="#2e6b46"/>
+<circle cx="448.9" cy="219.4" r="3" fill="#2e6b46"/>
+<circle cx="480.5" cy="201.3" r="3" fill="#2e6b46"/>
+<circle cx="512.1" cy="182.5" r="3" fill="#2e6b46"/>
+<circle cx="543.7" cy="163.0" r="3" fill="#2e6b46"/>
+<circle cx="575.3" cy="142.8" r="3" fill="#2e6b46"/>
+<circle cx="606.8" cy="121.9" r="3" fill="#2e6b46"/>
+<circle cx="638.4" cy="100.3" r="3" fill="#2e6b46"/>
+<circle cx="670.0" cy="78.0" r="3" fill="#2e6b46"/>
+<line x1="686" y1="128" x2="710" y2="128" stroke="#2e6b46" stroke-width="3"/>
+<text x="686" y="146" font-family="Georgia,serif" font-size="13" fill="#3b2a18">Vida</text>
+<text x="686" y="162" font-family="Georgia,serif" font-size="12" fill="#6b543a">nv20 = 2036</text>
+<polyline points="70.0,386.7 101.6,378.2 133.2,368.9 164.7,358.7 196.3,347.7 227.9,335.7 259.5,322.9 291.1,309.3 322.6,294.8 354.2,279.4 385.8,263.1 417.4,246.0 448.9,228.1 480.5,209.2 512.1,189.5 543.7,168.9 575.3,147.5 606.8,125.2 638.4,102.0 670.0,78.0" fill="none" stroke="#274b73" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="70.0" cy="386.7" r="3" fill="#274b73"/>
+<circle cx="101.6" cy="378.2" r="3" fill="#274b73"/>
+<circle cx="133.2" cy="368.9" r="3" fill="#274b73"/>
+<circle cx="164.7" cy="358.7" r="3" fill="#274b73"/>
+<circle cx="196.3" cy="347.7" r="3" fill="#274b73"/>
+<circle cx="227.9" cy="335.7" r="3" fill="#274b73"/>
+<circle cx="259.5" cy="322.9" r="3" fill="#274b73"/>
+<circle cx="291.1" cy="309.3" r="3" fill="#274b73"/>
+<circle cx="322.6" cy="294.8" r="3" fill="#274b73"/>
+<circle cx="354.2" cy="279.4" r="3" fill="#274b73"/>
+<circle cx="385.8" cy="263.1" r="3" fill="#274b73"/>
+<circle cx="417.4" cy="246.0" r="3" fill="#274b73"/>
+<circle cx="448.9" cy="228.1" r="3" fill="#274b73"/>
+<circle cx="480.5" cy="209.2" r="3" fill="#274b73"/>
+<circle cx="512.1" cy="189.5" r="3" fill="#274b73"/>
+<circle cx="543.7" cy="168.9" r="3" fill="#274b73"/>
+<circle cx="575.3" cy="147.5" r="3" fill="#274b73"/>
+<circle cx="606.8" cy="125.2" r="3" fill="#274b73"/>
+<circle cx="638.4" cy="102.0" r="3" fill="#274b73"/>
+<circle cx="670.0" cy="78.0" r="3" fill="#274b73"/>
+<line x1="686" y1="162" x2="710" y2="162" stroke="#274b73" stroke-width="3"/>
+<text x="686" y="180" font-family="Georgia,serif" font-size="13" fill="#3b2a18">Dano médio</text>
+<text x="686" y="196" font-family="Georgia,serif" font-size="12" fill="#6b543a">nv20 = 263.9</text>
+<line x1="70" y1="404" x2="670" y2="404" stroke="#3b2a18" stroke-width="2"/>
+<text x="70.0" y="424" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#3b2a18">nv 1</text>
+<text x="196.3" y="424" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#3b2a18">nv 5</text>
+<text x="354.2" y="424" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#3b2a18">nv 10</text>
+<text x="512.1" y="424" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#3b2a18">nv 15</text>
+<text x="670.0" y="424" font-family="Georgia,serif" font-size="12" text-anchor="middle" fill="#3b2a18">nv 20</text>
+<text x="70" y="446" font-family="Georgia,serif" font-size="12" fill="#6b543a">XP(n) = 60n² + 140n − 200 · vida e dano com termo quadrático suave — suba de nível sem quebrar a mesa.</text>
+</svg>
